@@ -51,7 +51,9 @@ h2 span{color:var(--blue)}
 #random:hover svg{transform:rotate(90deg)}
 .products{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,1.7vw,28px)}
 .go{--tint:#d9f6e5;--accent:#0ca966;--deep:#06482e;--turn:-6deg}
-.finance{--tint:#ebe5ff;--accent:#8052ed;--deep:#42237e;--turn:5deg}
+.finance{--tint:#dcf4ff;--accent:#007cb6;--deep:#064568;--turn:5deg}
+.app-name .finance-logo{width:min(9em,76%);height:1.96em;object-fit:cover}
+.content.finance .finance-logo{width:min(100%,8.6em);height:auto;aspect-ratio:4.7;object-fit:cover;margin:0;border-radius:0}
 .pick{--tint:#ffe0e7;--accent:#fa3666;--deep:#972444;--turn:-5deg}
 .card{background:var(--tint);display:flex;flex-direction:column;text-align:left;overflow:hidden;padding:7% 7% 0;border-radius:24px;container-type:inline-size}
 .app-name{display:flex;align-items:center;gap:.46em;font-size:clamp(1.125rem,1.76vw,1.62rem);font-weight:735;line-height:1.12;letter-spacing:-.052em;white-space:nowrap}
@@ -138,7 +140,7 @@ dialog::backdrop{background:#11142483;backdrop-filter:blur(6px)}
 @media(max-width:360px){.actions .pill{font-size:.8rem}#random{font-size:.795rem}.brand{font-size:1rem}.bar{gap:5px}.actions{flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 /* App previews */
-.balance{width:100%;display:grid;background:linear-gradient(115deg,#683cdb,#965dff);padding:4cqw 5cqw;border-radius:4cqw;color:white}
+.balance{width:100%;display:grid;background:linear-gradient(115deg,#005c9f,#008ccc);padding:4cqw 5cqw;border-radius:4cqw;color:white}
 .balance b{font-size:8cqw;letter-spacing:-.06em}
 .expense,.receipts label,.round,.picks,.pick-logo,.mini-actions,.pick .screenhead{display:flex;align-items:center}
 .expense{width:100%;justify-content:space-between;padding:4cqw 1cqw;color:var(--ink)}
@@ -154,7 +156,7 @@ dialog::backdrop{background:#11142483;backdrop-filter:blur(6px)}
 .receipts label{gap:10px;padding:.56em 0;cursor:pointer}
 .receipts b{margin-left:auto}
 .receipts input{margin:0;width:19px;height:19px;accent-color:var(--accent)}
-.receipts output{display:block;border-top:1px solid #502f8730;margin-top:8px;padding-top:12px;font-weight:780;text-align:right;font-size:1.13rem}
+.receipts output{display:block;border-top:1px solid #06517c30;margin-top:8px;padding-top:12px;font-weight:780;text-align:right;font-size:1.13rem}
 .content .note{font-size:.875rem}
 .content .reply{font-weight:750;color:var(--deep);text-align:center}
 .content .reply+button{display:block;margin:14px auto 0}

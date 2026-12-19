@@ -21,7 +21,7 @@ const apps = [
     }
   },
   {
-    key:'finance', name:'Only Finance', desc:'Zeig uns deine Belege. Für alles andere ist FinanzOnline zuständig.',
+    key:'finance', name:'Only Finance', wordmark:'<img class="finance-logo" src="Only-Finance.png" alt="Only Finance" width="2172" height="724">', desc:'Zeig uns deine Belege. Für alles andere ist FinanzOnline zuständig.',
     headline:'Deine Ausgaben', screen:'<span class="balance">Studienkosten<b>1.068,00 €</b></span><span class="expense">Fachliteratur <b>49,00 €</b></span>',
     intro:'Der Steuerausgleich für Studierende. Wähl die Belege für deinen Autobericht aus. Keine Sorge, das Finanzamt liest hier nicht mit.',
     demo:financeDemo
@@ -51,7 +51,7 @@ function openApp(i) {
   previous=i;
   const app = apps[i];
   if (app.key === 'pick') return app.demo();
-  show(logo(app.key)+'<h2 id="dialog-title">'+app.name+'</h2><p>'+app.intro+'</p><div class="demo"></div>', app.key);
+  show((app.wordmark ? '' : logo(app.key))+'<h2 id="dialog-title">'+(app.wordmark || app.name)+'</h2><p>'+app.intro+'</p><div class="demo"></div>', app.key);
   app.demo();
 }
 apps.forEach((app,i) => {
@@ -59,7 +59,7 @@ apps.forEach((app,i) => {
   button.className = 'card '+app.key;
   button.setAttribute('aria-label',app.name+' ausprobieren');
   button.setAttribute('aria-haspopup','dialog');
-  button.innerHTML = '<span class="app-name">'+logo(app.key)+app.name+'<span class="more"></span></span>'+
+  button.innerHTML = '<span class="app-name">'+(app.wordmark || (logo(app.key)+app.name))+'<span class="more"></span></span>'+
     '<span class="desc">'+app.desc+'</span>'+
     '<span class="device" aria-hidden="true"><span class="status">9:41'+icon('status')+'</span><span class="screenhead">'+app.headline+
     '</span><span class="screenbody">'+app.screen+'</span></span>';
